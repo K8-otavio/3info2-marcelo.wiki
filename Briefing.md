@@ -41,11 +41,12 @@ R= Os três principais concorrentes da empresa podem incluir:
 3. **Zenklub**: Voltado para profissionais de saúde mental, oferece agendamento online e recursos de gestão de consultas.
 
 8- Quais são as 3 referências de sites modelo?
-R= 1. **Zocdoc**: Um site fácil de navegar que permite que pacientes encontrem médicos, vejam avaliações e agendem consultas rapidamente.
+R= 
+Zocdoc: [zocdoc.com](https://www.zocdoc.com/)
 
-2. **Doctoralia**: Além de agendamentos, oferece informações sobre profissionais de saúde e permite que pacientes deixem avaliações.
+Doctoralia: [doctoralia.com.br](https://www.doctoralia.com.br/)
 
-3. **SimplePractice**: Voltado para terapeutas e profissionais de saúde mental, oferece um design clean e intuitivo, com funcionalidades de agendamento e gestão de clientes.
+SimplePractice: [simplepractice.com](https://www.simplepractice.com/)
 
 9- Qual o prazo de lançamentos do produto?
 R= O prazo de lançamento do produto pode variar, mas um cronograma típico seria de 4 a 6 meses. Isso incluiria etapas como planejamento, desenvolvimento, testes e ajustes, seguidos pelo lançamento e promoção da plataforma.
